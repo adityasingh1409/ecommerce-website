@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE | Premium Audio & Tech</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+</ul>
+<div class="cart-icon" id="cartBtn">
+    <i class="fa-solid fa-bag-shopping"></i>
+    <span class="cart-count">0</span>
+</div>
+</nav>
+</div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Experience Sound<br>Like Never Before</h1>
+            <p>Immerse yourself in pure audio perfection with our handcrafted collection of premium headphones and
+                speakers.</p>
+            <div class="hero-btns">
+                <a href="#products" class="btn btn-primary">Shop Collection</a>
+                <a href="#" class="btn btn-outline">View Details</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <!-- Placeholder for a premium headphone image. In a real app, I'd use a real asset. -->
+            <!-- Using a generated placeholder for now or I can use a font awesome icon if image fails, but let's try to simulate an image structure -->
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                alt="Premium Headphones">
+        </div>
+    </div>
+</section>
+
+<!-- Products Section -->
+<section class="products" id="products">
+    <div class="container">
+        <div class="section-header">
+            <h2>Curated Collection</h2>
+            <p>Meticulously engineered for the audiophile in you.</p>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Products will be injected here by JS -->
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" style="padding: 8rem 0; background: var(--bg-secondary);">
+    <div class="container">
+        <div class="section-header">
+            <h2>Our Story</h2>
+            <p>Passion for sound, designed for life.</p>
+        </div>
+        <div style="display: flex; gap: 4rem; align-items: center; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 300px;">
+                <h3 style="font-size: 2rem; margin-bottom: 1.5rem;">Crafting the Future of Audio</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                    Founded in 2024, LUXE was born from a simple belief: that audio equipment should look as good as
+                    it sounds. We combine audiophile-grade engineering with premium materials to create products
+                    that stand the test of time.
+                </p>
+                <p style="color: var(--text-secondary);">
+                    Every product is meticulously tuned by our expert sound engineers to deliver a rich, immersive
+                    listening experience that reveals every detail of your favorite music.
+                </p>
+            </div>
+            <div style="flex: 1; min-width: 300px;">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                    alt="About Us" style="border-radius: 20px;">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" style="padding: 8rem 0;">
+    <div class="container">
+        <div class="section-header">
+            <h2>Get in Touch</h2>
+            <p>We'd love to hear from you.</p>
+        </div>
+        <div style="max-width: 600px; margin: 0 auto; background: var(--bg-card); padding: 3rem; border-radius: 20px;">
+            <form onsubmit="event.preventDefault(); alert('Message sent!');">
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; margin-bottom: 0.5rem;">Name</label>
+                    <input type="text"
+                        style="width: 100%; padding: 1rem; background: var(--bg-secondary); border: 1px solid var(--border-color); color: #fff; border-radius: 10px;"
+                        placeholder="Your Name">
+                </div>
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; margin-bottom: 0.5rem;">Email</label>
+                    <input type="email"
+                        style="width: 100%; padding: 1rem; background: var(--bg-secondary); border: 1px solid var(--border-color); color: #fff; border-radius: 10px;"
+                        placeholder="your@email.com">
+                </div>
+                <div style="margin-bottom: 2rem;">
+                    <label style="display: block; margin-bottom: 0.5rem;">Message</label>
+                    <textarea
+                        style="width: 100%; padding: 1rem; background: var(--bg-secondary); border: 1px solid var(--border-color); color: #fff; border-radius: 10px; min-height: 150px;"
+                        placeholder="How can we help?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>LUXE.</h3>
+                <p style="color: var(--text-muted);">Redefining the way you listen to music. Premium audio equipment
+                    for the modern connoisseur.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#">Headphones</a></li>
+                    <li><a href="#">Speakers</a></li>
+                    <li><a href="#">Accessories</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Warranty</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Stay Connected</h3>
+                <div class="social-links">
+                    <!-- Social icons would go here -->
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 LUXE Audio. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Cart Sidebar -->
+<div class="overlay" id="overlay"></div>
+<div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+        <h3>Your Cart</h3>
+        <span class="close-cart" id="closeCart"><i class="fa-solid fa-xmark"></i></span>
+    </div>
+    <div class="cart-items" id="cartItems">
+        <!-- Cart items will be here -->
+    </div>
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>Total</span>
+            <span id="cartTotal">$0.00</span>
+        </div>
+        <button class="btn btn-primary" style="width: 100%;">Checkout</button>
+    </div>
+</div>
+
+<script src="/app.js"></script>
+</body>
+
+</html>
